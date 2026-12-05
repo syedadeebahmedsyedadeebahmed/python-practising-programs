@@ -20,4 +20,4 @@ def calculator():
         print("Invalid operator.")
 
 if __name__ == "__main__":
-    calculator()
+   calculator()
